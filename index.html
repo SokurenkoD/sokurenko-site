@@ -76,6 +76,11 @@
     .format-card{background:var(--paper);border:1px solid rgba(23,61,50,.1);padding:32px 28px;border-radius:var(--radius);box-shadow:0 8px 24px rgba(22,36,29,.035)}
     .format-card h3{font-size:1.2rem;margin:0 0 14px;color:var(--green)}
     .format-card p{color:var(--muted);margin:0}
+    .course-card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px 48px;align-items:center;margin-top:18px;padding:40px 36px;background:var(--green);color:var(--cream);border-radius:var(--radius)}
+    .course-card h3{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.15;letter-spacing:-.035em;margin:0 0 12px}
+    .course-card p{margin:0;max-width:640px;color:rgba(243,240,232,.78)}
+    .course-card .number{margin-bottom:14px;letter-spacing:.06em}
+    @media(max-width:760px){.course-card{grid-template-columns:1fr;padding:30px 23px}.course-card .btn{width:100%}}
     .cases{background:var(--graphite);color:var(--cream)}
     .cases .section-intro{color:rgba(243,240,232,.68)}
     .case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
@@ -200,7 +205,7 @@
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Меню</button>
     <nav class="nav" id="main-nav" aria-label="Основная навигация">
-      <a href="#about">Обо мне</a><a href="#services">Услуги</a><a href="#cases">Кейсы</a><a href="#testimonials">Отзывы</a><a href="#contacts">Контакты</a>
+      <a href="#about">Обо мне</a><a href="#services">Услуги</a><a href="hybrid-sales.html">Курс</a><a href="#cases">Кейсы</a><a href="#testimonials">Отзывы</a><a href="#contacts">Контакты</a>
     </nav>
   </div>
 </header>
@@ -263,6 +268,10 @@
         <article class="format-card reveal"><div class="number">02</div><h3>Операционное сопровождение собственника</h3><p>Регулярная работа с собственником: управленческие решения, приоритеты, контроль изменений и участие в повышении эффективности бизнеса.</p></article>
         <article class="format-card reveal"><div class="number">03</div><h3>Проектное участие</h3><p>Подключаюсь к конкретной задаче на ограниченный период: перезапуск продаж, перестройка управления, формирование команды и другие изменения.</p></article>
       </div>
+      <article class="course-card reveal" id="course">
+        <div><div class="number">Курс «ИИ в управлении бизнесом и продажами»</div><h3>Гибридный отдел продаж</h3><p>На примере вашего отдела разберём, где теряются сделки, что поручить искусственному интеллекту и как проверить, окупятся ли изменения.</p></div>
+        <a class="btn" href="hybrid-sales.html">Посмотреть курс <span aria-hidden="true">→</span></a>
+      </article>
     </div>
   </section>
 
