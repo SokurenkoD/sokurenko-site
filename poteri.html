@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Где отдел продаж теряет деньги · Денис Сокуренко</title>
+<meta name="description" content="Тринадцать вопросов, отвечаете кнопками. В конце видно, с чего начать.">
+<link rel="icon" href="/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#173D32;--gold:#B69A65;--gold-d:#7A6232;--cream:#F3F0E8;--paper:#FBFAF6;--ink:#252A27;--muted:#5F6862;--line:rgba(23,61,50,.18);--bad:#A8432F}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.6 Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Manrope,Inter,Arial,sans-serif;line-height:1.18;letter-spacing:-.025em;margin:0;text-wrap:balance}
+p{margin:0}
+button,input{font:inherit;color:inherit}
+.w{width:min(760px,calc(100% - 40px));margin-inline:auto}
+header{background:var(--green);color:var(--cream);padding:34px 0 38px}
+header .who{font-size:14px;color:#D4C29D;margin-bottom:18px}
+header h1{font-size:clamp(30px,6vw,48px);font-weight:800}
+header p{margin-top:14px;max-width:600px;color:rgba(243,240,232,.84)}
+body.run header{padding:18px 0}body.run header p,body.run header .who{display:none}body.run header h1{font-size:20px}
+main{padding:34px 0 80px}
+.cnt{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.bar{height:5px;border-radius:3px;background:rgba(23,61,50,.12);margin:8px 0 28px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--gold)}
+h2{font-size:clamp(23px,4.4vw,31px);font-weight:700;outline:none}
+.hint{margin-top:10px;color:var(--muted)}
+.opts{display:grid;gap:10px;margin-top:24px}
+.opt{text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:16px 18px;cursor:pointer;font-weight:500}
+.opt:hover{border-color:var(--gold);background:#fff}
+.opt.sel{border-color:var(--green);box-shadow:inset 0 0 0 1px var(--green)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.back{margin-top:22px;background:none;border:0;padding:8px 0;color:var(--muted);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.btn{display:inline-block;background:var(--gold);color:#171918;border:1px solid var(--gold);border-radius:8px;padding:13px 20px;font-weight:700;cursor:pointer;text-decoration:none}
+.btn.g{background:transparent;border-color:var(--green);color:var(--green)}
+section{margin-top:48px}
+section>h2{font-size:25px}
+.lead{margin-top:10px;color:var(--muted)}
+.map{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid var(--line)}
+.map li{display:grid;grid-template-columns:1fr auto;gap:14px;padding:11px 0;border-bottom:1px solid var(--line)}
+.map b{font-weight:600;font-size:15px;white-space:nowrap}
+.s0{color:var(--green)}.s1{color:var(--gold-d)}.s2{color:var(--bad)}
+.place{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 26px 24px;margin-top:18px}
+.place h3{font-size:22px}
+.ans{margin-top:8px;color:var(--muted)}
+.why{margin-top:14px}
+.today{margin-top:16px;padding:14px 16px;background:var(--cream);border-radius:8px}
+dl{margin:18px 0 0;display:grid;grid-template-columns:118px 1fr;gap:10px 16px}
+dt{font-weight:700;color:var(--green)}dd{margin:0}
+.calc{background:var(--green);color:var(--cream);border-radius:14px;padding:26px;margin-top:18px}
+.calc .f{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.calc label{font-size:15px;display:flex;flex-direction:column;justify-content:space-between;gap:7px}
+.calc input{width:100%;padding:12px 14px;border-radius:8px;border:1px solid rgba(243,240,232,.35);background:rgba(255,255,255,.08);color:#fff;font-size:18px}
+.sum{font:800 clamp(30px,7vw,44px)/1.1 Manrope,Arial,sans-serif;margin-top:22px;font-variant-numeric:tabular-nums}
+.calc .n{margin-top:8px;color:rgba(243,240,232,.82);font-size:15px}
+.pr{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin-top:18px;overflow:hidden}
+.pr .h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid var(--line)}
+.pr pre{margin:0;padding:18px 20px;white-space:pre-wrap;overflow-wrap:anywhere;font:400 14.5px/1.6 Inter,Arial,sans-serif;max-height:260px;overflow:auto}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.end{border-top:1px solid var(--line);padding-top:30px}
+@media(max-width:560px){dl{grid-template-columns:1fr;gap:3px}dd{margin-bottom:10px}.calc .f{grid-template-columns:1fr}.place{padding:20px 18px}}
+@media print{.calc,.acts,.back,.pr{display:none}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<div class="who">Денис Сокуренко · Операционный советник · ИИ для бизнеса</div>
+<h1>Где отдел продаж теряет деньги</h1>
+<p>Тринадцать вопросов, отвечаете кнопками. В конце увидите, с чего начать, и получите задание для нейросети под ваши ответы.</p>
+</div></header>
+<main><div class="w" id="app"></div></main>
+<script>
+/* Ответы никуда не отправляются и не сохраняются. Счётчиков на странице нет. */
+var TG='https://t.me/Sokurenko_D';
+var CTX=[
+ {k:'role',t:'Кто вы в компании?',h:'Продаёте сами? Там, где написано «менеджер», отвечайте про себя.',o:[['own','Собственник'],['rop','Руководитель отдела продаж'],['self','Продаю сам, отдела пока нет']]},
+ {k:'team',t:'Сколько человек продают?',o:[['1','Один'],['2-3','Двое или трое'],['4-10','От четырёх до десяти'],['10+','Больше десяти']]},
+ {k:'crm',t:'Где живут ваши сделки?',h:'Не где должны, а где на самом деле.',o:[['crm','В CRM, и её заполняют'],['half','CRM есть, но половина в голове и в мессенджерах'],['table','В таблице или в 1С'],['none','В голове, блокноте и переписке']]}
+];
+/* Порядок = очередь при равных ответах: сначала деньги, которые ближе всего */
+var P=[
+ {k:'reply',n:'Первый ответ на заявку',t:'Заявка пришла, а менеджер занят. Когда клиент получит ответ?',
+  o:['В течение получаса, даже если менеджер занят','В тот же день','Как повезёт. Или не знаю'],
+  why:'Пока менеджер занят, клиент пишет следующему в списке. И вы об этом не узнаете: в отчёте он просто «не вышел на связь».',
+  now:'Возьмите десять последних заявок и запишите: когда пришла, когда ответили. Смотрите на самую долгую, а не на среднюю.',
+  reg:'Кто отвечает, если менеджер занят, в отпуске или уже семь вечера. Одно имя, а не «кто-нибудь».',
+  prog:'Напоминает, что заявка ждёт, и зовёт второго, если первый не ответил.',
+  ai:'Готовит черновик ответа по заявке, пока менеджер занят.',man:'Читает черновик, правит и отправляет сам.'},
+ {k:'step',n:'Следующий шаг в сделке',t:'Откройте любые десять сделок. У скольких записано, что делаем дальше и когда?',
+  o:['Почти у всех','Примерно у половины','У единиц. Или не знаю'],
+  why:'Сделка без следующего шага не отказ и не продажа. Она просто висит, пока клиент не купит у другого.',
+  now:'Посчитайте открытые сделки, где нет следующего шага с датой. Число может испортить обед, зато честное.',
+  reg:'Закончили разговор - записали, что дальше и какого числа. Без этого сделка считается брошенной.',
+  prog:'Каждое утро показывает сделки без шага и просроченные.',
+  ai:'Не нужен. Тут хватает фильтра и привычки.',man:'Решает, какие сделки спасать, а какие честно закрыть.'},
+ {k:'promise',n:'Обещания клиентам',t:'Менеджер обещал прислать расчёт в среду и забыл. Как вы об этом узнаете?',
+  o:['Увижу в тот же день сам','На планёрке, если спрошу','От клиента. Или никак'],
+  why:'Клиент помнит, что вы обещали. Если о забытом обещании первым говорит он, дальше разговор идёт уже о скидке.',
+  now:'Прочитайте три последние переписки и выпишите каждое «пришлю», «уточню», «перезвоню». Рядом - сделали или нет.',
+  reg:'Каждое обещание записывается с датой и именем того, кто его дал.',
+  prog:'Напоминает менеджеру до срока, а вам показывает просроченное.',
+  ai:'Находит обещания в переписке и в записи разговора, чтобы не выписывать руками.',man:'Держит слово. Или звонит первым и говорит, что не успевает.'},
+ {k:'late',n:'Сорванные сроки',t:'Заказ задерживается. Кто первым заговорит об этом?',
+  o:['Мы, заранее','Когда как','Обычно клиент спрашивает сам'],
+  why:'Задержку ещё можно простить. Молчание - вряд ли. И следующий заказ уходит туда, где предупреждают.',
+  now:'Вспомните пять последних задержек. По каждой: кто позвонил первым и сколько дней вы молчали.',
+  reg:'Кто сообщает продажам о задержке, в какой срок и кто звонит клиенту.',
+  prog:'Сравнивает дату, обещанную клиенту, с датой от производства или склада.',
+  ai:'Помогает написать сообщение: что случилось, новая дата, что предлагаем.',man:'Звонит клиенту. Плохую новость лучше услышать от человека.'},
+ {k:'think',n:'«Мы подумаем»',t:'Клиент получил предложение и ушёл думать. Что дальше?',
+  o:['В карточке стоит дата, когда вернёмся','Менеджер вернётся, если вспомнит','Ждём, что сам напишет'],
+  why:'На этого клиента уже потратили рекламу, время и расчёт. Не вернуться к нему - бросить работу за шаг до денег.',
+  now:'Найдите всех, кому отправили предложение за последний месяц и больше не писали. Это список на завтрашнее утро.',
+  reg:'После предложения сразу договариваемся, когда вернёмся и с каким вопросом.',
+  prog:'Раз в неделю собирает список, к кому пора вернуться.',
+  ai:'Готовит черновик по прошлой переписке, а не «ну что, надумали?»',man:'Выясняет, что мешает: цена, срок, доверие или решает другой человек.'},
+ {k:'repeat',n:'Постоянные клиенты',t:'Постоянный клиент перестал заказывать. Когда вы это заметите?',
+  o:['Сразу, как пропустит обычный срок','Через месяц-другой','Случайно. Или не замечу'],
+  why:'Он не ругался и не жаловался. Просто заказал в другом месте. Самая тихая потеря из всех.',
+  now:'Выпишите десять лучших клиентов прошлого года и дату последнего заказа у каждого.',
+  reg:'У каждого постоянного клиента есть ответственный и обычный срок между заказами.',
+  prog:'По понедельникам показывает, кто свой срок пропустил.',
+  ai:'Почти не нужен. Разве что подготовить повод для звонка по прошлым заказам.',man:'Звонит и спрашивает, как дела. Без «специального предложения».'},
+ {k:'stage',n:'Шаг, на котором уходят',t:'На каком шаге у вас уходит больше всего клиентов?',
+  o:['Знаю, могу показать в цифрах','Догадываюсь','Не знаю'],
+  why:'Если шаг неизвестен, лечить начинают всё сразу: ещё рекламы, ещё тренинг, ещё менеджер. Дорого и мимо.',
+  now:'За прошлый месяц посчитайте: сколько было заявок, разговоров по делу, предложений, оплат. Где самый большой обрыв, туда и смотреть.',
+  reg:'Когда сделка переходит на следующий шаг. Одинаково для всех менеджеров.',
+  prog:'Считает переходы по шагам и по каждому менеджеру.',
+  ai:'Помогает искать причины, но только после того, как цифры сошлись.',man:'Выбирает один шаг и меняет что-то одно. Иначе непонятно, что помогло.'},
+ {k:'talk',n:'Разговоры менеджеров',t:'Кто слушает, как менеджеры разговаривают с клиентами?',
+  o:['Разбираем каждую неделю по одному списку','Слушаю, когда что-то случилось','Никто'],
+  why:'Менеджер скажет «дорого», и вы пойдёте менять цену. А в разговоре он даже не спросил, зачем клиенту это нужно.',
+  now:'Послушайте три разговора, которые закончились ничем. Не ругайтесь, просто запишите, где клиент остыл.',
+  reg:'Пять-семь пунктов, что должно прозвучать в разговоре. Одни для всех.',
+  prog:'Собирает записи в одном месте, чтобы их не искать.',
+  ai:'Вот здесь он силён: проверяет разговор по вашему списку и приводит цитаты.',man:'Берёт одну ошибку в неделю и тренирует её с менеджером.'},
+ {k:'discount',n:'Скидки',t:'Менеджер хочет дать скидку. Как это устроено?',
+  o:['Есть предел и причина, всё записано','Спрашивает меня','Даёт сам, узнаю потом. Или не узнаю'],
+  why:'Скидка вычитается из прибыли, а не из выручки. Продажи в отчёте растут, а денег почему-то не прибавилось.',
+  now:'Поднимите сделки со скидкой за месяц: кто дал, сколько и почему. Посмотрите отдельно на последнюю неделю.',
+  reg:'До какого размера менеджер решает сам и что просит взамен: срок, объём, предоплату.',
+  prog:'Показывает скидки по людям и по дням.',
+  ai:'Не нужен. Здесь нужны правило и арифметика.',man:'Согласует исключения. И отказывает, это тоже работа.'},
+ {k:'meet',n:'Поручения после планёрки',t:'Планёрка прошла. Что с поручениями через неделю?',
+  o:['Есть список: кто, что, к какому числу','Что-то делается, что-то забыли','Обсуждаем то же самое ещё раз'],
+  why:'Час времени всего отдела, и на выходе «надо бы заняться». Через неделю тот же разговор, те же лица.',
+  now:'Вспомните прошлую планёрку. Назовите три поручения, исполнителя и срок. Не вышло - вот и ответ.',
+  reg:'Поручение без имени и даты не записываем: это пожелание.',
+  prog:'Напоминает исполнителю, а вам утром показывает просроченное.',
+  ai:'Из записи встречи собирает список: кто, что, к какому числу.',man:'Проверяет список сразу после встречи и отвечает за своё.'}
+];
+var ST=['Под контролем','Держится на памяти','Не видно'];
+var A={},i=0,app=document.getElementById('app'),N=CTX.length+P.length;
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function lab(k){var q=CTX.find(function(x){return x.k==k});return q.o.find(function(o){return o[0]==A[k]})[1]}
+function ask(focus){
+ document.body.classList.toggle('run',i>0);
+ var c=i<CTX.length,q=c?CTX[i]:P[i-CTX.length],o=c?q.o:q.o.map(function(t,j){return [j,t]});
+ app.innerHTML='<div class="cnt">Вопрос '+(i+1)+' из '+N+'</div><div class="bar"><i style="width:'+(i/N*100)+'%"></i></div><h2 tabindex="-1">'+q.t+'</h2>'+(q.h?'<p class="hint">'+q.h+'</p>':'')+
+ '<div class="opts">'+o.map(function(x){return '<button class="opt'+(A[q.k]===x[0]?' sel':'')+'" data-v="'+x[0]+'">'+x[1]+'</button>'}).join('')+'</div>'+(i?'<button class="back">Назад</button>':'');
+ app.querySelectorAll('.opt').forEach(function(b,j){b.onclick=function(){A[q.k]=o[j][0];i++;i<N?ask(true):result();scrollTo(0,0)}});
+ var bk=app.querySelector('.back');if(bk)bk.onclick=function(){i--;ask(true)};
+ if(focus)app.querySelector('h2').focus({preventScroll:true});
+}
+function weak(){return P.map(function(p,n){return {p:p,s:A[p.k],n:n}}).filter(function(x){return x.s>0}).sort(function(a,b){return b.s-a.s||a.n-b.n})}
+function where(){return {crm:'Сделки ведём в CRM, её заполняют',half:'CRM есть, но половина сделок в голове и мессенджерах',table:'Сделки ведём в таблице или в 1С',none:'Сделки в голове, блокноте и переписке'}[A.crm]}
+var SAFE='Не проси у меня имена, телефоны и почту клиентов. Если пришлю, скажи, чтобы я их убрал. Клиентов называем «клиент 1», «клиент 2».';
+function p1(){
+ var w=weak(),top=w.slice(0,3),L=[];
+ L.push('Ты - опытный консультант по продажам и управлению. Помоги мне найти, где отдел продаж теряет деньги, и начать исправлять одно место. Работаем в виде разговора.','',
+ 'О НАС','- Я: '+lab('role').toLowerCase()+'.','- Продают: '+lab('team').toLowerCase()+'.','- '+where()+'.','',
+ 'ЧТО Я УЖЕ ОТВЕТИЛ');
+ P.forEach(function(p){L.push('- '+p.t+' Ответ: '+p.o[A[p.k]]+'.')});
+ L.push('',top.length?'НАЧНИ С ЭТИХ МЕСТ, ПО ПОРЯДКУ':'СЛАБЫХ МЕСТ Я НЕ НАЗВАЛ');
+ if(top.length)top.forEach(function(x,n){L.push((n+1)+'. '+x.p.n+'. Первая проверка: '+x.p.now)});
+ else L.push('Проверь, не приукрасил ли я. Выбери три ответа и попроси подтвердить их цифрами.');
+ L.push('','КАК РАБОТАТЬ',
+ '- Задавай один вопрос за раз и жди ответа. Ответ размытый - переспроси и приведи пример хорошего.',
+ '- Сначала факты и числа, потом выводы. Чего я не знаю, так и записывай: «не знаем». Числа за меня не придумывай.',
+ '- Не хвали меня и не поддакивай. Если я себя обманываю, скажи прямо.',
+ '- '+SAFE,
+ '- По каждому месту спроси, что мы уже пробовали и почему не прижилось.','',
+ 'ЧТО ПРЕДЛАГАТЬ','Строго в таком порядке:','1. Регламент: одно правило, которое помещается в две строки.','2. Программа: что может считать или напоминать обычная программа без нейросети.','3. ИИ: только если первых двух мало. Не нужен - так и скажи.','4. Человек: что остаётся за ним. Клиенту ничего не отправляется без проверки человеком.','',
+ 'ЧТО ОТДАТЬ В КОНЦЕ','Один лист:','1. Одно место, с которого начинаем, и почему оно.','2. Что показала проверка: числа, которые я назвал.','3. Правило в две строки.','4. Кто отвечает и с какого числа начинаем.','5. Одно число, по которому через 30 дней поймём, помогло или нет. Сколько оно сейчас.','6. Что пока не трогаем.','',
+ 'Начни с первого вопроса.');
+ return L.join('\n');
+}
+function p2(){return ['Прошло 30 дней. Помоги честно проверить, помогло или нам показалось.','','Сначала попроси у меня лист, который мы составили в прошлый раз. Нет листа - остановись и скажи, что сравнивать не с чем.','','Потом по одному вопросу:','1. Каким было наше число и каким стало? Попроси оба, вместе с тем, из скольких сделок оно посчитано.','2. Правило выполняли все или только пока я смотрел?','3. Что ещё изменилось за месяц: сезон, реклама, цены, люди? Могло ли число сдвинуться из-за этого?','4. Что мешало?','','Если сделок мало, скажи прямо: рано делать вывод.','В конце выбери одно: оставляем, меняем или убираем. И назови следующее место, если это уже держится без напоминаний.',SAFE].join('\n')}
+function money(){
+ var g=function(id){return parseFloat(document.getElementById(id).value.replace(/\s/g,'').replace(',','.'))||0},a=g('c1'),b=g('c2'),s=document.getElementById('sum');
+ s.textContent=a>0&&b>0?Math.round(a*b).toLocaleString('ru-RU')+' ₽':'Впишите два числа';
+}
+function copy(t,b){
+ var l=b.textContent,ok=function(){b.textContent='Скопировано';setTimeout(function(){b.textContent=l},1500)};
+ function fb(){var a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();if(document.execCommand('copy'))ok();a.remove()}
+ navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(t).then(ok,fb):fb();
+}
+function plural(n,a,b,c){var d=n%10,h=n%100;return d==1&&h!=11?a:d>1&&d<5&&(h<12||h>14)?b:c}
+function result(){
+ document.body.classList.add('run');
+ var w=weak(),top=w.slice(0,3),dark=w.filter(function(x){return x.s==2}).length,h='';
+ var head=!w.length?'По ответам у вас всё под контролем':dark?dark+' '+plural(dark,'место','места','мест')+' из десяти вам не '+(dark==1?'видно':'видны'):'Всё держится на памяти людей';
+ if(dark>4)head=dark+' мест из десяти вам не видно';if(dark==10)head='Все десять мест вам не видны';
+ var sub=!w.length?'Либо отдел правда хорош, либо отвечали по памяти. Проверьте три ответа цифрами: задание для нейросети ниже как раз для этого.':dark==1?'Это ещё не потеря. Но если она там есть, вы узнаете последним.':dark?'Это ещё не потери. Это места, где они могут быть, а вы узнаете последним.':'Пока люди помнят, работает. До первого отпуска или увольнения.';
+ h+='<h2 tabindex="-1">'+head+'</h2><p class="lead">'+sub+'</p><ul class="map">'+P.map(function(p){var s=A[p.k];return '<li><span>'+p.n+'</span><b class="s'+s+'">'+ST[s]+'</b></li>'}).join('')+'</ul>';
+ if(top.length){
+  h+='<section><h2>'+(top.length>1?'С чего начать':'Начните отсюда')+'</h2><p class="lead">'+(w.length>3?'Все сразу не чините. Возьмите первое, остальные подождут.':'Берите по одному. Иначе не поймёте, что помогло.')+(A.crm=='none'||A.crm=='half'?' И сначала соберите сделки в одно место, хотя бы в таблицу: '+(A.crm=='half'?'половина в голове':'всё в голове')+', и программе смотреть не на что.':'')+'</p>';
+  top.forEach(function(x,n){var p=x.p;h+='<article class="place"><h3>'+(n+1)+'. '+p.n+'</h3><p class="ans">Ваш ответ: '+p.o[x.s]+'</p><p class="why">'+p.why+'</p><p class="today"><b>Проверьте сегодня.</b> '+p.now+'</p><dl><dt>Регламент</dt><dd>'+p.reg+'</dd><dt>Программа</dt><dd>'+p.prog+'</dd><dt>ИИ</dt><dd>'+p.ai+'</dd><dt>Человек</dt><dd>'+p.man+'</dd></dl></article>'});
+  h+='</section>';
+ }
+ h+='<section><h2>Сколько денег без присмотра</h2><p class="lead">Посчитайте сделки, где не записано, что делать дальше.</p><div class="calc"><div class="f"><label for="c1">Таких сделок сейчас<input id="c1" inputmode="numeric" autocomplete="off"></label><label for="c2">Средний чек, ₽<input id="c2" inputmode="numeric" autocomplete="off"></label></div><div class="sum" id="sum" aria-live="polite">Впишите два числа</div><p class="n">Это не убыток: часть клиентов и так бы не купила. Это сумма, за которой сейчас никто не смотрит.</p></div></section>';
+ h+='<section><h2>Разберите первое место с нейросетью</h2><p class="lead">Скопируйте и отправьте первым сообщением в ChatGPT, Claude, DeepSeek или другую. Она будет спрашивать, вы отвечайте, можно голосом. Имена и телефоны клиентов не пишите.</p>'+
+ [['Разбор сейчас',p1()],['Проверка через 30 дней',p2()]].map(function(x,n){return '<div class="pr"><div class="h"><h3>'+x[0]+'</h3><button class="btn'+(n?' g':'')+'" data-c="'+n+'">Скопировать</button></div><pre tabindex="0">'+esc(x[1])+'</pre></div>'}).join('')+
+ '<div class="acts"><button class="btn g" id="dl">Скачать всё файлом</button><button class="btn g" id="rs">Изменить ответы</button></div></section>';
+ h+='<section class="end"><h2>Застряли или цифры не сходятся?</h2><p class="lead">Напишите мне в Telegram, какое место вышло первым и что показала проверка.</p><div class="acts"><a class="btn" href="'+TG+'" target="_blank" rel="noopener">Написать Денису</a></div></section>';
+ app.innerHTML=h;
+ var T=[p1(),p2()];
+ app.querySelectorAll('[data-c]').forEach(function(b){b.onclick=function(){copy(T[b.dataset.c],b)}});
+ ['c1','c2'].forEach(function(id){document.getElementById(id).oninput=money});
+ document.getElementById('rs').onclick=function(){i=0;ask(true);scrollTo(0,0)};
+ document.getElementById('dl').onclick=function(){
+  var t='ГДЕ ОТДЕЛ ПРОДАЖ ТЕРЯЕТ ДЕНЬГИ\n\n'+P.map(function(p){return '- '+p.n+': '+ST[A[p.k]]}).join('\n')+'\n\n'+top.map(function(x,n){var p=x.p;return (n+1)+'. '+p.n+'\nПроверьте сегодня: '+p.now+'\nРегламент: '+p.reg+'\nПрограмма: '+p.prog+'\nИИ: '+p.ai+'\nЧеловек: '+p.man}).join('\n\n')+'\n\n=== РАЗБОР СЕЙЧАС ===\n\n'+T[0]+'\n\n=== ПРОВЕРКА ЧЕРЕЗ 30 ДНЕЙ ===\n\n'+T[1]+'\n\nДенис Сокуренко, '+TG+'\n';
+  var a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+t],{type:'text/plain;charset=utf-8'}));a.download='Где отдел продаж теряет деньги.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},1000)};
+ app.querySelector('h2').focus({preventScroll:true});
+}
+ask();
+</script>
+</body>
+</html>
