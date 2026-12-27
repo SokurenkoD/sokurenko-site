@@ -153,7 +153,7 @@ var P=[
   prog:'Напоминает исполнителю, а вам утром показывает просроченное.',
   ai:'Из записи встречи собирает список: кто, что, к какому числу.',man:'Проверяет список сразу после встречи и отвечает за своё.'}
 ];
-var ST=['Под контролем','Держится на памяти','Не видно'];
+var ST=['Под контролем','В памяти менеджера','Не видно'];
 var A={},i=0,app=document.getElementById('app'),N=CTX.length+P.length;
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 function lab(k){var q=CTX.find(function(x){return x.k==k});return q.o.find(function(o){return o[0]==A[k]})[1]}
@@ -203,7 +203,7 @@ function plural(n,a,b,c){var d=n%10,h=n%100;return d==1&&h!=11?a:d>1&&d<5&&(h<12
 function result(){
  document.body.classList.add('run');
  var w=weak(),top=w.slice(0,3),dark=w.filter(function(x){return x.s==2}).length,h='';
- var head=!w.length?'По ответам у вас всё под контролем':dark?dark+' '+plural(dark,'место','места','мест')+' из десяти вам не '+(dark==1?'видно':'видны'):'Всё держится на памяти людей';
+ var head=!w.length?'По ответам у вас всё под контролем':dark?dark+' '+plural(dark,'место','места','мест')+' из десяти вам не '+(dark==1?'видно':'видны'):w.length+' '+plural(w.length,'место','места','мест')+' из десяти в памяти менеджера';
  if(dark>4)head=dark+' мест из десяти вам не видно';if(dark==10)head='Все десять мест вам не видны';
  var sub=!w.length?'Либо отдел правда хорош, либо отвечали по памяти. Проверьте три ответа цифрами: задание для нейросети ниже как раз для этого.':dark==1?'Это ещё не потеря. Но если она там есть, вы узнаете последним.':dark?'Это ещё не потери. Это места, где они могут быть, а вы узнаете последним.':'Пока люди помнят, работает. До первого отпуска или увольнения.';
  h+='<h2 tabindex="-1">'+head+'</h2><p class="lead">'+sub+'</p><ul class="map">'+P.map(function(p){var s=A[p.k];return '<li><span>'+p.n+'</span><b class="s'+s+'">'+ST[s]+'</b></li>'}).join('')+'</ul>';
