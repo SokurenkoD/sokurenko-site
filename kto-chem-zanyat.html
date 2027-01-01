@@ -1,5 +1,19 @@
 <!DOCTYPE html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Кто чем занят</title><meta name="robots" content="noindex"><meta name="description" content="Час рядом с менеджером: нажимайте, чем он занят, а сводка посчитается сама."><meta property="og:title" content="Кто чем занят"><meta property="og:description" content="Час рядом с менеджером: нажимайте, чем он занят, а сводка посчитается сама."><meta name="format-detection" content="telephone=no">
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114886672', 'ym');
+
+    ym(114886672, 'init', {ssr:true, webvisor:false, clickmap:false, referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:false});
+</script>
+<!-- /Yandex.Metrika counter -->
+<script src="celi.js" defer></script>
+<title>Кто чем занят</title><meta name="robots" content="noindex"><meta name="description" content="Час рядом с менеджером: нажимайте, чем он занят, а сводка посчитается сама."><meta property="og:title" content="Кто чем занят"><meta property="og:description" content="Час рядом с менеджером: нажимайте, чем он занят, а сводка посчитается сама."><meta name="format-detection" content="telephone=no">
 <style>
 :root{--g:#173D32;--deep:#102D25;--gold:#B69A65;--sand:#E3BE7C;--cream:#F3F0E8;--paper:#FBFAF6;--ink:#252A27;--mut:#5F6862;--or:#FF6A2B;--line:#E2DDD0}
 *{box-sizing:border-box;margin:0}body{font:16px/1.45 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--cream);-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -37,7 +51,8 @@ h1{font-size:clamp(32px,6vw,54px);line-height:1.02;letter-spacing:-.025em;font-w
 </style></head><body>
 <div class="top"><div class="in"><div class="row sp"><h1>Кто чем занят</h1><button class="ghost" id="demo"></button></div><p id="sub"></p></div></div>
 <div class="wrap"><div class="tabs" id="tabs"></div><div class="box" id="box"></div>
-<div class="keep" id="keep"><h2>Сохраните свою таблицу</h2><p>Записи лежат только в этом браузере. На другом телефоне или компьютере таблица откроется пустой, а через неделю-другую записи могут стереться. Сохраните файл и загрузите его там, где хотите продолжить.</p><div class="row"><button class="sv" data-a="keep">Сохранить мою таблицу</button><button class="ld" data-a="load">Загрузить сохранённую</button></div><input type="file" id="file" hidden aria-label="Файл с таблицей"><p id="kmsg" role="status"></p></div><p class="foot">Денис Сокуренко, таблица к ролику «Кого ИИ уволит из продаж, а кому поднимет цену».</p></div>
+<div class="keep" id="keep"><h2>Сохраните свою таблицу</h2><p>Записи лежат только в этом браузере. На другом телефоне или компьютере таблица откроется пустой, а через неделю-другую записи могут стереться. Сохраните файл и загрузите его там, где хотите продолжить.</p><div class="row"><button class="sv" data-a="keep">Сохранить мою таблицу</button><button class="ld" data-a="load">Загрузить сохранённую</button></div><input type="file" id="file" hidden aria-label="Файл с таблицей"><p id="kmsg" role="status"></p></div><p class="foot">Денис Сокуренко, таблица к ролику «Кого ИИ уволит из продаж, а кому поднимет цену».</p><p class="foot" style="margin-top:8px;font-size:12px;opacity:.75;text-align:center">Сайт использует cookie и Яндекс.Метрику. <a href="politika.html#site" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Подробнее</a></p></div>
+<noscript><div><img src="https://mc.yandex.ru/watch/114886672" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <script>
 const K=[['Разговор с клиентом','#2E8B68','#fff'],['Не дозвонился','#93AFA2','#102D25'],['Записи и CRM','#FF6A2B','#2A0F03'],['Решал, кому звонить','#E3BE7C','#3A2B0C'],['Дела внутри компании','#6A87A3','#fff'],['Другое','#C5BFAE','#33312A']];
 const M=[['ai','Отдать ИИ'],['me','Человеку'],['no','Выбросить']],KEY='kto-chem-zanyat';
